@@ -1,0 +1,65 @@
+name: Bug 报告
+description: 报告 Snapline 使用过程中遇到的问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写以下信息，帮助我们更快定位问题。
+  - type: input
+    id: os-version
+    attributes:
+      label: 操作系统版本
+      description: 例如 Windows 11 23H2 / Windows 10 22H2
+      placeholder: Windows 11 23H2
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Snapline 版本
+      description: 例如 v1.5.1 Beta 2
+      placeholder: v1.5.1 Beta 2
+    validations:
+      required: true
+  - type: input
+    id: dotnet-version
+    attributes:
+      label: .NET Framework 版本
+      placeholder: 4.8
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么？期望的行为是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 请列出具体的操作步骤
+      placeholder: |
+        1. 打开 Snapline
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志信息（可选）
+      description: 可附上 diagnostics.log 或 clipboard-error.log 的相关内容
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: 其他信息
+      description: 截图、相关设置等
+    validations:
+      required: false
